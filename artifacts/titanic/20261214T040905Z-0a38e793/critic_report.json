@@ -1,0 +1,27 @@
+{
+  "decision": "GO",
+  "deterministic_validation": {
+    "checks": {
+      "approved_features": true,
+      "baseline_and_metrics": true,
+      "disjoint_split": true,
+      "pipeline_configuration": true
+    },
+    "errors": [],
+    "passed": true
+  },
+  "findings": [
+    "Deterministic validation checks: {'approved_features': True, 'disjoint_split': True, 'pipeline_configuration': True, 'baseline_and_metrics': True}.",
+    "Configured input feature names: ['pclass', 'sex', 'age', 'sibsp', 'parch', 'fare', 'embarked'].",
+    "The audit checked the required baseline, candidate models, in-pipeline preprocessing, and six cross-validation metrics.",
+    "Selected candidate: random_forest; training-CV mean F1=0.732922."
+  ],
+  "genuine_llm": true,
+  "llm_decision": "GO",
+  "provider": "ollama",
+  "risks": [
+    "Titanic is public and the LLM may have prior knowledge of the data.",
+    "Related passengers may cross a random row split; group isolation was not implemented.",
+    "Training cross-validation results are not final hold-out metrics."
+  ]
+}

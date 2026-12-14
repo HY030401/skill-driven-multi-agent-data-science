@@ -1,0 +1,13 @@
+{
+  "dataset_sha256": "81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2",
+  "holdout_fraction": 0.2,
+  "holdout_row_ids_sha256": "a5a808b922e2c0eeddf4e4eb59ef38f231a15ea4dfd4169d1ffafde2b3885e17",
+  "holdout_rows": 179,
+  "holdout_rows_or_labels_shared_with_agents": false,
+  "random_state": 42,
+  "row_ids_disjoint": true,
+  "split_strategy": "train_test_split(stratify=survived)",
+  "train_fraction": 0.8,
+  "train_row_ids_sha256": "aec5c6c198ad1df3bcd8cb4ba3ab87311496153ea16d496cd90f9d012470cc98",
+  "train_rows": 712
+}

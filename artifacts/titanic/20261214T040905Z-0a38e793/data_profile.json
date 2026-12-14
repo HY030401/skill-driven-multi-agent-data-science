@@ -1,0 +1,122 @@
+{
+  "categorical_summary": {
+    "embarked": {
+      "top_values": {
+        "C": 139,
+        "Q": 55,
+        "S": 516,
+        "nan": 2
+      },
+      "unique_count": 3
+    },
+    "sex": {
+      "top_values": {
+        "female": 253,
+        "male": 459
+      },
+      "unique_count": 2
+    }
+  },
+  "data_scope": "training_partition_only",
+  "duplicate_training_rows": 72,
+  "feature_columns": [
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked"
+  ],
+  "feature_types": {
+    "age": "numeric",
+    "embarked": "categorical",
+    "fare": "numeric",
+    "parch": "numeric",
+    "pclass": "numeric",
+    "sex": "categorical",
+    "sibsp": "numeric"
+  },
+  "missing_values": {
+    "age": {
+      "count": 137,
+      "fraction": 0.19241573033707865
+    },
+    "embarked": {
+      "count": 2,
+      "fraction": 0.0028089887640449437
+    },
+    "fare": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "parch": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "pclass": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "sex": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "sibsp": {
+      "count": 0,
+      "fraction": 0.0
+    }
+  },
+  "numeric_summary": {
+    "age": {
+      "25%": 21.0,
+      "50%": 28.5,
+      "75%": 39.0,
+      "max": 80.0,
+      "mean": 29.807686956521735,
+      "min": 0.42,
+      "std": 14.485210890283215
+    },
+    "fare": {
+      "25%": 7.8958,
+      "50%": 14.4542,
+      "75%": 31.0,
+      "max": 512.3292,
+      "mean": 31.819826264044945,
+      "min": 0.0,
+      "std": 48.05910427661551
+    },
+    "parch": {
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 6.0,
+      "mean": 0.3904494382022472,
+      "min": 0.0,
+      "std": 0.8381338994728318
+    },
+    "pclass": {
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "mean": 2.308988764044944,
+      "min": 1.0,
+      "std": 0.8335632357216292
+    },
+    "sibsp": {
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 8.0,
+      "mean": 0.49297752808988765,
+      "min": 0.0,
+      "std": 1.0607197670677073
+    }
+  },
+  "rows": 712,
+  "target_distribution": {
+    "0": 439,
+    "1": 273
+  }
+}
